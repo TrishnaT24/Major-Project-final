@@ -1,0 +1,7 @@
+Flask
+Flask-CORS
+deepface
+sentence-transformers
+numpy
+pillow
+scikit-learn
